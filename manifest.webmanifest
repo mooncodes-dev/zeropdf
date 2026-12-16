@@ -1,0 +1,20 @@
+{
+  "id": "/zeropdf/",
+  "name": "ZeroPDF — 문서 스캔·PDF 도구",
+  "short_name": "ZeroPDF",
+  "description": "설치 없이 브라우저에서 문서 스캔, 책 좌우 분리, PDF 병합·분할·압축, 한국어·영어 OCR. 파일은 기기 안에서만 처리합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/zeropdf/",
+  "scope": "/zeropdf/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#e11d48",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "purpose": "any", "sizes": "192x192", "src": "/zeropdf/icons/icon-192.png", "type": "image/png" },
+    { "purpose": "any", "sizes": "512x512", "src": "/zeropdf/icons/icon-512.png", "type": "image/png" },
+    { "purpose": "maskable", "sizes": "512x512", "src": "/zeropdf/icons/icon-maskable-512.png", "type": "image/png" }
+  ]
+}

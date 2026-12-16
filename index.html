@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e11d48" />
+
+    <title>ZeroPDF — 문서 스캔·책 좌우 분할·PDF 병합·분할·압축·OCR 무료 도구</title>
+    <meta
+      name="description"
+      content="ZeroPDF는 설치·회원가입 없이 브라우저에서 바로 쓰는 무료 PDF 도구입니다. 휴대폰으로 문서를 스캔하고, 펼친 책을 좌우 페이지로 나누고, PDF를 병합·분할·압축하며, 한국어·영어 OCR로 글자를 추출합니다. 파일은 서버로 올리지 않고 기기 안에서 처리합니다."
+    />
+    <meta
+      name="keywords"
+      content="PDF 병합, PDF 합치기, PDF 분할, PDF 압축, 문서 스캔, 책 스캔, 책 좌우 분할, OCR, 한국어 OCR, PDF 텍스트 추출, PDF 워터마크, PDF 페이지 번호, PDF 암호 설정, PDF 서명, 무료 PDF 도구"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="ZeroPDF" />
+    <link rel="canonical" href="https://mooncodes-dev.github.io/zeropdf/" />
+    <link rel="alternate" hreflang="ko" href="https://mooncodes-dev.github.io/zeropdf/" />
+    <link rel="alternate" hreflang="x-default" href="https://mooncodes-dev.github.io/zeropdf/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZeroPDF" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="ZeroPDF — 문서 스캔·PDF 병합·분할·압축·OCR 무료 도구" />
+    <meta
+      property="og:description"
+      content="휴대폰으로 문서를 스캔하고, 펼친 책을 좌우로 나누고, PDF를 병합·분할·압축하고, 한국어·영어 OCR로 글자를 뽑습니다. 설치·회원가입 없이, 파일 업로드 없이 브라우저에서."
+    />
+    <meta property="og:url" content="https://mooncodes-dev.github.io/zeropdf/" />
+    <meta property="og:image" content="https://mooncodes-dev.github.io/zeropdf/icons/icon-512.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="ZeroPDF 앱 아이콘" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ZeroPDF — 문서 스캔·PDF 병합·분할·압축·OCR 무료 도구" />
+    <meta
+      name="twitter:description"
+      content="설치 없이 브라우저에서 문서 스캔·책 좌우 분할·PDF 병합/분할/압축·한국어 OCR. 파일 업로드 없는 무료 PDF 도구."
+    />
+    <meta name="twitter:image" content="https://mooncodes-dev.github.io/zeropdf/icons/icon-512.png" />
+    <meta name="twitter:image:alt" content="ZeroPDF 앱 아이콘" />
+
+    <link rel="manifest" href="/zeropdf/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/zeropdf/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/zeropdf/icons/icon-192.png" />
+
+    <!--
+      [애드센스] 승인 후 설정 2곳만 바꾸면 하단 광고 슬롯이 자동으로 켜집니다.
+        1) 본문 아래 <aside id="mp-ad"> 의 data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" → 실제 퍼블리셔 ID
+        2) 같은 태그의 data-ad-slot="0000000000" → 애드센스에서 만든 광고 단위 번호
+      XXXXXXXXXXXXXXXXXXXX 가 그대로면 스크립트를 로드하지 않고 슬롯도 숨겨 둡니다(레이아웃 영향 없음).
+      로더는 페이지 맨 아래 인라인 스크립트가 처리하므로 <head> 는 건드릴 필요가 없습니다.
+    -->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": "https://mooncodes-dev.github.io/zeropdf/#app",
+        "name": "ZeroPDF",
+        "alternateName": "제로피디에프",
+        "url": "https://mooncodes-dev.github.io/zeropdf/",
+        "description": "ZeroPDF는 설치·회원가입 없이 브라우저에서 쓰는 무료 PDF 도구입니다. 문서 스캔, 펼친 책 좌우 분리, PDF 병합·분할·압축, 한국어·영어 OCR, PDF→Word·이미지 변환, 워터마크·페이지 번호, 암호 설정·잠금 해제·서명을 파일 업로드 없이 처리합니다.",
+        "applicationCategory": "UtilitiesApplication",
+        "applicationSubCategory": "PDF 도구, 문서 스캐너, OCR",
+        "operatingSystem": "Web browser (Chrome, Edge, Safari, Firefox, Android, iOS)",
+        "browserRequirements": "최신 브라우저, 스캔 시 카메라 접근 권한",
+        "inLanguage": "ko",
+        "isAccessibleForFree": true,
+        "image": "https://mooncodes-dev.github.io/zeropdf/icons/icon-512.png",
+        "featureList": [
+          "문서 스캔: 카메라 자동 촬영, 컬러·회색·흑백 보정, 펼친 책 좌우 분리",
+          "PDF 병합, 분할, 압축",
+          "한국어·영어 OCR(문자 인식)",
+          "PDF → Word, PDF → 이미지, 이미지 → PDF, 텍스트 추출",
+          "페이지 정리·회전, 페이지 번호, 워터마크",
+          "PDF 암호 설정·잠금 해제·서명"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock"
+        },
+        "sameAs": ["https://github.com/mooncodes-dev/zeropdf"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://mooncodes-dev.github.io/zeropdf/#faq",
+        "inLanguage": "ko",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ZeroPDF는 무료인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네, 모든 도구를 무료로 씁니다. 회원가입과 결제가 없고 파일 개수나 페이지 수를 따로 제한하지 않습니다(처리 한도는 쓰는 기기의 메모리에 따릅니다). 광고는 페이지 맨 아래 한 곳에만 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "PDF 파일이 서버로 업로드되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 스캔 보정, PDF 병합·분할·압축, OCR 모두 사용자의 브라우저 안에서 처리되며 파일이 서버로 전송되거나 저장되지 않습니다. 작업은 열어 둔 탭에서 기기 성능만큼 진행됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "펼친 책을 좌우 페이지로 나눌 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 문서 스캔의 책 모드에서 좌우 분리를 고르면 한 장으로 찍은 펼침면을 왼쪽·오른쪽 페이지로 자동 분리합니다. 자동 감지가 잘 맞지 않으면 책 모드를 직접 선택하고 남길 쪽(양쪽·왼쪽만·오른쪽만)을 지정하면 됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "OCR은 어떤 언어를 인식하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "한국어와 영어를 인식합니다(한국어+영어 동시 인식 지원). 스캔한 사진이나 PDF 페이지에서 글자를 뽑아 텍스트로 저장할 수 있습니다. 인식은 기기에서 도는 OCR 엔진으로 처리되므로 문서 내용이 외부로 나가지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "휴대폰에서도 쓸 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 휴대폰 브라우저에서 카메라로 연속 촬영해 바로 PDF로 만들 수 있습니다. 홈 화면에 추가하면 설치한 앱처럼 전체 화면으로 열립니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "설치나 회원가입이 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "필요 없습니다. 주소만 열면 바로 쓰고, 결과 파일은 브라우저에서 내려받습니다. 작업 목록은 기기에만 저장됩니다."
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://mooncodes-dev.github.io/zeropdf/#website",
+        "url": "https://mooncodes-dev.github.io/zeropdf/",
+        "name": "ZeroPDF",
+        "inLanguage": "ko",
+        "description": "브라우저에서 바로 쓰는 무료 문서 스캔·PDF 도구"
+      }
+    </script>
+
+    <script type="module" crossorigin src="/zeropdf/assets/index-Dm3YSiAm.js"></script>
+    <link rel="modulepreload" crossorigin href="/zeropdf/assets/tesseract-Cxxmsv5E.js" />
+    <link rel="stylesheet" crossorigin href="/zeropdf/assets/index-C04-2vX0.css" />
+
+    <style>
+      /* 하단 정적 섹션 — React 앱(#root)과 완전히 분리되어 앱 레이아웃에 관여하지 않습니다. */
+      #mp-info {
+        border-top: 1px solid #e2e8f0;
+        background: #ffffff;
+        margin-top: 24px;
+        overflow-wrap: anywhere;
+        word-break: keep-all;
+      }
+      #mp-info .mp-wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 32px 16px 40px;
+      }
+      #mp-info * {
+        max-width: 100%;
+      }
+      #mp-info h2 {
+        font-size: 20px;
+        line-height: 1.35;
+        margin: 0 0 10px;
+        color: #0f172a;
+      }
+      #mp-info h3 {
+        font-size: 15px;
+        margin: 22px 0 8px;
+        color: #334155;
+      }
+      #mp-info p {
+        margin: 0 0 8px;
+        font-size: 14px;
+        line-height: 1.75;
+        color: #334155;
+      }
+      #mp-info .mp-lead {
+        font-size: 15px;
+        color: #1e293b;
+      }
+      #mp-info ul {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 14px;
+        line-height: 1.75;
+        color: #334155;
+      }
+      #mp-info li {
+        margin: 0 0 6px;
+      }
+      #mp-info li strong {
+        color: #0f172a;
+      }
+      #mp-info a {
+        color: #be123c;
+        text-decoration: none;
+      }
+      #mp-info a:hover {
+        text-decoration: underline;
+      }
+      #mp-info section {
+        margin: 0 0 28px;
+      }
+      #mp-info details {
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 12px 14px;
+        margin: 0 0 8px;
+        background: #f8fafc;
+      }
+      #mp-info details[open] {
+        background: #ffffff;
+      }
+      #mp-info summary {
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.5;
+      }
+      #mp-info details p {
+        margin: 8px 0 0;
+        font-size: 13.5px;
+      }
+      /* AdSense — data-ad-client 가 아직 XXXXXXXXXXXXXXXXXXXX 이면 슬롯 자체를 감춥니다. */
+      .mp-ad {
+        display: none;
+      }
+      .mp-ad[data-ad-client]:not([data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"]) {
+        display: block;
+        margin: 28px 0 0;
+        padding: 8px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        background: #ffffff;
+      }
+      .mp-ad-label {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.04em;
+        color: #94a3b8;
+        margin: 0 0 4px;
+      }
+      .mp-ad ins {
+        display: block;
+        width: 100%;
+      }
+      .mp-support {
+        margin: 28px 0 0;
+        padding: 14px 16px;
+        border: 1px solid #e2e8f0;
+        border-left: 3px solid #e11d48;
+        border-radius: 10px;
+        background: #f8fafc;
+      }
+      .mp-support-title {
+        margin: 0 0 4px;
+        font-size: 14px;
+        font-weight: 700;
+        color: #0f172a;
+      }
+      .mp-support-text {
+        margin: 0 !important;
+        font-size: 13.5px;
+        line-height: 1.7;
+        color: #475569;
+      }
+      .mp-copy {
+        margin: 20px 0 0 !important;
+        font-size: 12px;
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!--
+      검색 엔진·AI 검색(GEO) 크롤러와 처음 방문자를 위한 정적 안내 섹션.
+      React 앱(#root) 밖에 있어 마운트·레이아웃·가로 스크롤에 영향을 주지 않습니다.
+    -->
+    <div id="mp-info">
+      <div class="mp-wrap">
+        <section aria-labelledby="mp-about-title">
+          <h2 id="mp-about-title">ZeroPDF는 무엇인가요?</h2>
+          <p class="mp-lead">
+            ZeroPDF는 설치도 회원가입도 없이 브라우저에서 바로 쓰는 PDF 도구 모음입니다. 휴대폰으로 문서를 촬영해
+            스캔하고, 펼친 책을 좌우 페이지로 나누고, PDF를 병합·분할·압축하고, 한국어·영어 OCR로 글자를 뽑을 수
+            있습니다. 파일은 서버로 보내지 않고 쓰는 기기 안에서 처리합니다.
+          </p>
+          <h3>할 수 있는 일</h3>
+          <ul>
+            <li><strong>문서 스캔</strong> — 카메라 자동 촬영, 컬러·회색·흑백 보정, 펼친 책 좌우 분리(책 모드).</li>
+            <li><strong>PDF 병합·분할·압축</strong> — 여러 PDF를 하나로, 페이지 단위로 나누기, 용량 줄이기.</li>
+            <li><strong>OCR</strong> — 스캔한 이미지나 PDF 페이지에서 한국어·영어 글자 추출.</li>
+            <li><strong>변환</strong> — PDF → Word, PDF → 이미지, 이미지 → PDF, 텍스트 추출.</li>
+            <li><strong>정리·표시</strong> — 페이지 회전·삭제·순서 변경, 페이지 번호 넣기, 워터마크.</li>
+            <li><strong>보안·서명</strong> — 암호 설정, 잠금 해제, 그리기·이미지·글자 서명.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="mp-faq-title">
+          <h2 id="mp-faq-title">자주 묻는 질문</h2>
+          <details>
+            <summary>ZeroPDF는 무료인가요?</summary>
+            <p>
+              네, 모든 도구를 무료로 씁니다. 회원가입과 결제가 없고 파일 개수나 페이지 수를 따로 제한하지 않습니다(처리
+              한도는 쓰는 기기의 메모리에 따릅니다). 광고는 페이지 맨 아래 한 곳에만 있습니다.
+            </p>
+          </details>
+          <details>
+            <summary>PDF 파일이 서버로 업로드되나요?</summary>
+            <p>
+              아니요. 스캔 보정, PDF 병합·분할·압축, OCR 모두 사용자의 브라우저 안에서 처리되며 파일이 서버로
+              전송되거나 저장되지 않습니다. 작업은 열어 둔 탭에서 기기 성능만큼 진행됩니다.
+            </p>
+          </details>
+          <details>
+            <summary>펼친 책을 좌우 페이지로 나눌 수 있나요?</summary>
+            <p>
+              네. 문서 스캔의 책 모드에서 좌우 분리를 고르면 한 장으로 찍은 펼침면을 왼쪽·오른쪽 페이지로 자동
+              분리합니다. 자동 감지가 잘 맞지 않으면 책 모드를 직접 선택하고 남길 쪽(양쪽·왼쪽만·오른쪽만)을
+              지정하면 됩니다.
+            </p>
+          </details>
+          <details>
+            <summary>OCR은 어떤 언어를 인식하나요?</summary>
+            <p>
+              한국어와 영어를 인식합니다(한국어+영어 동시 인식 지원). 스캔한 사진이나 PDF 페이지에서 글자를 뽑아
+              텍스트로 저장할 수 있습니다. 인식은 기기에서 도는 OCR 엔진으로 처리되므로 문서 내용이 외부로 나가지
+              않습니다.
+            </p>
+          </details>
+          <details>
+            <summary>휴대폰에서도 쓸 수 있나요?</summary>
+            <p>
+              네. 휴대폰 브라우저에서 카메라로 연속 촬영해 바로 PDF로 만들 수 있습니다. 홈 화면에 추가하면 설치한
+              앱처럼 전체 화면으로 열립니다.
+            </p>
+          </details>
+          <details>
+            <summary>설치나 회원가입이 필요한가요?</summary>
+            <p>
+              필요 없습니다. 주소만 열면 바로 쓰고, 결과 파일은 브라우저에서 내려받습니다. 작업 목록은 기기에만
+              저장됩니다.
+            </p>
+          </details>
+        </section>
+
+        <!-- 애드센스 슬롯: data-ad-client 의 XXXXXXXXXXXXXXXXXXXX 를 실제 퍼블리셔 ID로 바꾸면 자동으로 표시됩니다. -->
+        <aside
+          class="mp-ad"
+          id="mp-ad"
+          data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+          data-ad-slot="0000000000"
+          aria-label="광고"
+        >
+          <span class="mp-ad-label">광고</span>
+          <ins
+            class="adsbygoogle"
+            style="display: block"
+            data-ad-format="auto"
+            data-full-width-responsive="true"
+          ></ins>
+        </aside>
+
+        <!-- 후원·제휴 자리: 아래 문구의 링크를 실제 후원(토스·카카오페이·GitHub Sponsors)이나 제휴 링크로 바꿔 쓰세요. -->
+        <aside class="mp-support" aria-label="Moon 서비스 안내">
+          <p class="mp-support-title">ZeroPDF는 서버 없이 돌아갑니다</p>
+          <p class="mp-support-text">
+            파일을 받아 두는 서버가 없어서 운영비가 거의 들지 않고, 그래서 무료로 유지됩니다. 만든 사람의 다른
+            작업은 <a href="https://moonnote.top" rel="noopener">Moon Note</a>와
+            <a href="https://github.com/mooncodes-dev/zeropdf" rel="noopener">GitHub 저장소</a>에서 볼 수
+            있습니다.
+          </p>
+        </aside>
+
+        <p class="mp-copy">ZeroPDF · 2026 · 파일은 기기 안에서만 처리됩니다.</p>
+      </div>
+    </div>
+
+    <noscript>
+      <p style="max-width: 960px; margin: 0 auto; padding: 0 16px 32px; font-size: 14px; color: #475569">
+        PDF 도구를 쓰려면 브라우저에서 JavaScript를 켜 주세요. 위 안내는 자바스크립트 없이도 볼 수 있습니다.
+      </p>
+    </noscript>
+
+    <!--
+      애드센스 로더 — data-ad-client 가 실제 퍼블리셔 ID(ca-pub- + 숫자 16자리)일 때만 스크립트를 붙입니다.
+      설정 전에는 아무 요청도 보내지 않으므로 지금 배포본에는 광고 관련 네트워크 호출이 없습니다.
+    -->
+    <script>
+      (function () {
+        var slot = document.getElementById('mp-ad');
+        if (!slot) return;
+        var client = slot.getAttribute('data-ad-client') || '';
+        if (!/^ca-pub-\d{16}$/.test(client)) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.crossOrigin = 'anonymous';
+        s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + client;
+        document.head.appendChild(s);
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      })();
+    </script>
+  </body>
+</html>
