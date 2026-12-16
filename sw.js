@@ -1,5 +1,5 @@
 // 2번 최소 SW 자산을 확장 — 앱 셸 프리캐시 + 동일 오리진 GET 캐시 우선.
-const CACHE_NAME = 'zeropdf-v1';
+const CACHE_NAME = 'zeropdf-v2';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
