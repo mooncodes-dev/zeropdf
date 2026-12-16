@@ -3,7 +3,7 @@
 > ZeroPDF는 설치·회원가입 없이 브라우저에서 바로 쓰는 무료 PDF 도구입니다. 문서 스캔, 펼친 책 좌우 페이지 분리, PDF 병합·분할·압축, 한국어·영어 OCR을 파일 업로드 없이 기기 안에서 처리합니다.
 
 - 사이트: https://mooncodes-dev.github.io/zeropdf/
-- 소장 코드: https://github.com/mooncodes-dev/zeropdf
+- 소스 코드: https://github.com/mooncodes-dev/zeropdf
 - 언어: 한국어 (ko)
 - 비용: 무료 (회원가입·결제 없음)
 - 처리 방식: 100% 브라우저 로컬 처리 — 스캔 이미지와 PDF가 서버로 전송되거나 저장되지 않습니다.
