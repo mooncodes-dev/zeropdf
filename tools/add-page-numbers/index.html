@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e11d48" />
+    <title>페이지 번호 추가 — 무료 PDF 도구 · ZeroPDF</title>
+    <meta name="description" content="PDF 페이지에 “1 / 10”, “- 1 -” 같은 페이지 번호를 원하는 위치·크기·글꼴 색으로 넣습니다. 시작 번호와 첫 페이지 건너뛰기도 지원합니다. 설치·회원가입 없이 브라우저에서, 파일 업로드 없이 기기 안에서 처리합니다." />
+    <meta name="keywords" content="페이지 번호 추가, 모든 페이지에 번호를 넣습니다, 페이지, 번호, 추가, 무료 PDF, ZeroPDF, PDF 편집" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="ZeroPDF" />
+    <link rel="canonical" href="https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/" />
+    <link rel="alternate" hreflang="ko" href="https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/" />
+    <link rel="alternate" hreflang="x-default" href="https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZeroPDF" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="페이지 번호 추가 — 무료 PDF 도구 · ZeroPDF" />
+    <meta property="og:description" content="PDF 페이지에 “1 / 10”, “- 1 -” 같은 페이지 번호를 원하는 위치·크기·글꼴 색으로 넣습니다. 시작 번호와 첫 페이지 건너뛰기도 지원합니다. 설치·회원가입 없이 브라우저에서, 파일 업로드 없이 기기 안에서 처리합니다." />
+    <meta property="og:url" content="https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/" />
+    <meta property="og:image" content="https://mooncodes-dev.github.io/zeropdf/icons/icon-512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="페이지 번호 추가 — 무료 PDF 도구 · ZeroPDF" />
+    <meta name="twitter:description" content="PDF 페이지에 “1 / 10”, “- 1 -” 같은 페이지 번호를 원하는 위치·크기·글꼴 색으로 넣습니다. 시작 번호와 첫 페이지 건너뛰기도 지원합니다. 설치·회원가입 없이 브라우저에서, 파일 업로드 없이 기기 안에서 처리합니다." />
+    <meta name="twitter:image" content="https://mooncodes-dev.github.io/zeropdf/icons/icon-512.png" />
+    <link rel="manifest" href="/zeropdf/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/zeropdf/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/zeropdf/icons/icon-192.png" />
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "페이지 번호 추가 — ZeroPDF",
+  "url": "https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/",
+  "description": "PDF 페이지에 “1 / 10”, “- 1 -” 같은 페이지 번호를 원하는 위치·크기·글꼴 색으로 넣습니다. 시작 번호와 첫 페이지 건너뛰기도 지원합니다.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "inLanguage": "ko",
+  "isPartOf": {
+    "@id": "https://mooncodes-dev.github.io/zeropdf/#website"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "페이지 번호 추가 하는 방법",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "PDF를 선택합니다"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "위치·형식·시작 번호를 고릅니다"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "“번호 추가”를 눌러 결과를 받습니다"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "표지에는 번호를 빼고 싶어요",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "“첫 페이지 건너뛰기”를 켜면 첫 장은 번호 없이 두고 다음 장부터 1번으로 셉니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "“1 / 10”처럼 전체 페이지 수를 넣을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "번호 형식에서 “1 / N”을 고르면 현재 번호와 전체 페이지 수가 함께 표시됩니다."
+      }
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ZeroPDF",
+      "item": "https://mooncodes-dev.github.io/zeropdf/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "PDF 편집",
+      "item": "https://mooncodes-dev.github.io/zeropdf/#cat-edit"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "페이지 번호 추가",
+      "item": "https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/"
+    }
+  ]
+}</script>
+    <script type="module" crossorigin src="/zeropdf/assets/i18n-p-h3LJ5j.js"></script>
+    <script type="module" crossorigin src="/zeropdf/assets/pdflib-DhW6maAd.js"></script>
+    <script type="module" crossorigin src="/zeropdf/assets/jszip-DA_LhFXk.js"></script>
+    <script type="module" crossorigin src="/zeropdf/assets/mammoth-C52_N8iX.js"></script>
+    <script type="module" crossorigin src="/zeropdf/assets/pdfjs-C075cjKM.js"></script>
+    <script type="module" crossorigin src="/zeropdf/assets/tool-CyVOu4BF.js"></script>
+    <link rel="stylesheet" crossorigin href="/zeropdf/assets/i18n-P3FvG6Fg.css">
+  </head>
+  <body data-page="tool" data-tool="add-page-numbers">
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../../"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="m9 13 2 2 4-4"/></svg></span><span class="brand-name">ZeroPDF</span></a>
+        <nav class="site-nav" aria-label="Main"><a href="../../#tools" data-i18n="allTools">모든 도구</a><a href="../../#how" data-i18n="howItWorks">사용 방법</a></nav>
+        <button id="lang-toggle" class="btn btn-sm lang-btn" type="button" aria-label="Language">English</button>
+      </div>
+    </header>
+    <main>
+      <section class="tool-hero">
+        <div class="wrap">
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../" data-i18n="home">홈</a> / <span data-i18n="tool.cat">PDF 편집</span></nav>
+          <div class="tool-title-row">
+            <span class="tool-title-icon tool-icon-edit"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 11v6m-2-4 2-2 2 2"/></svg></span>
+            <div><h1 data-i18n="tool.name">페이지 번호 추가</h1><p class="tool-desc" data-i18n="tool.desc">PDF 페이지에 “1 / 10”, “- 1 -” 같은 페이지 번호를 원하는 위치·크기·글꼴 색으로 넣습니다. 시작 번호와 첫 페이지 건너뛰기도 지원합니다.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="tool-workspace">
+        <div class="wrap"><div id="tool-app" class="tool-app"><p class="result-note">페이지 번호 추가 도구를 불러오는 중…</p></div></div>
+      </section>
+      <section class="tool-info">
+        <div class="wrap info-grid">
+          <div>
+            <h2 data-i18n="tool.stepsTitle">이렇게 사용하세요</h2>
+            <ol class="steps-list">
+<li data-i18n="tool.step.0">PDF를 선택합니다</li>
+<li data-i18n="tool.step.1">위치·형식·시작 번호를 고릅니다</li>
+<li data-i18n="tool.step.2">“번호 추가”를 눌러 결과를 받습니다</li>
+            </ol>
+          </div>
+          <div>
+            <h2 data-i18n="faqHeading">자주 묻는 질문</h2>
+            <div class="faq-list">
+<details open><summary data-i18n="tool.faq.0.q">표지에는 번호를 빼고 싶어요</summary><p data-i18n="tool.faq.0.a">“첫 페이지 건너뛰기”를 켜면 첫 장은 번호 없이 두고 다음 장부터 1번으로 셉니다.</p></details>
+<details><summary data-i18n="tool.faq.1.q">“1 / 10”처럼 전체 페이지 수를 넣을 수 있나요?</summary><p data-i18n="tool.faq.1.a">번호 형식에서 “1 / N”을 고르면 현재 번호와 전체 페이지 수가 함께 표시됩니다.</p></details>
+<details><summary data-i18n="shared.0.q">ZeroPDF는 무료인가요?</summary><p data-i18n="shared.0.a">네. 모든 도구를 회원가입·결제 없이 무료로 씁니다. 파일 개수나 페이지 수를 따로 제한하지 않으며 처리 한도는 쓰는 기기의 메모리에 따릅니다.</p></details>
+<details><summary data-i18n="shared.1.q">파일이 서버로 업로드되나요?</summary><p data-i18n="shared.1.a">아니요. 변환·편집·OCR 모두 브라우저 안에서 실행되며 파일이 서버로 전송되거나 저장되지 않습니다.</p></details>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="related">
+        <div class="wrap">
+          <h2 data-i18n="relatedTools">다른 도구</h2>
+          <div class="related-grid">
+<a class="tool-card" href="../rotate-pdf/"><span class="tool-icon tool-icon-edit"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span><span class="tool-card-body"><span class="tool-card-name">PDF 회전</span><span class="tool-card-desc">페이지를 한 번에 90도씩 돌립니다</span></span><span class="tool-card-arrow" aria-hidden="true">→</span></a>
+<a class="tool-card" href="../add-watermark/"><span class="tool-icon tool-icon-edit"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/><path d="M9 13.5a3 3 0 0 0 3 3"/></svg></span><span class="tool-card-body"><span class="tool-card-name">워터마크 추가</span><span class="tool-card-desc">글자나 이미지 워터마크를 넣습니다</span></span><span class="tool-card-arrow" aria-hidden="true">→</span></a>
+<a class="tool-card" href="../crop-pdf/"><span class="tool-icon tool-icon-edit"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2v16a2 2 0 0 0 2 2h14"/><path d="M2 6h16a2 2 0 0 1 2 2v14"/></svg></span><span class="tool-card-body"><span class="tool-card-name">PDF 자르기</span><span class="tool-card-desc">여백을 잘라내고 영역을 맞춥니다</span></span><span class="tool-card-arrow" aria-hidden="true">→</span></a>
+<a class="tool-card" href="../edit-pdf/"><span class="tool-icon tool-icon-edit"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg></span><span class="tool-card-body"><span class="tool-card-name">PDF 편집</span><span class="tool-card-desc">글자·이미지·도형을 페이지에 올립니다</span></span><span class="tool-card-arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <aside class="mp-ad" id="mp-ad" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" aria-label="광고">
+          <span class="mp-ad-label" data-i18n="adLabel">광고</span>
+          <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        </aside>
+        <aside class="mp-support" aria-label="Moon 서비스 안내">
+          <p class="mp-support-title" data-i18n="supportTitle">ZeroPDF는 서버 없이 돌아갑니다</p>
+          <p class="mp-support-text" data-i18n="supportText">파일을 받아 두는 서버가 없어서 운영비가 거의 들지 않고, 그래서 무료로 유지됩니다. 만든 사람의 다른 작업은 Moon Note와 GitHub 저장소에서 볼 수 있습니다.</p>
+        </aside>
+        <div class="footer-links">
+          <a href="../../" data-i18n="allTools">모든 도구</a>
+          <a href="https://moonnote.top" rel="noopener">Moon Note</a>
+          <a href="https://github.com/mooncodes-dev/zeropdf" rel="noopener">GitHub</a>
+          <a href="/zeropdf/llms.txt">llms.txt</a>
+          <a href="/zeropdf/sitemap.xml">sitemap.xml</a>
+        </div>
+        <p class="mp-copy" data-i18n="footerNote">ZeroPDF · 2026 · 파일은 기기 안에서만 처리됩니다.</p>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var slot = document.getElementById('mp-ad');
+        if (!slot) return;
+        var client = slot.getAttribute('data-ad-client') || '';
+        if (!/^ca-pub-\d{16}$/.test(client)) return;
+        var s = document.createElement('script');
+        s.async = true; s.crossOrigin = 'anonymous';
+        s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + client;
+        document.head.appendChild(s);
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      })();
+    </script>
+  </body>
+</html>

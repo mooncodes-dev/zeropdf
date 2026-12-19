@@ -1,0 +1,29 @@
+{
+  "name": "ZeroPDF — 무료 PDF 도구",
+  "short_name": "ZeroPDF",
+  "description": "설치 없이 브라우저에서 쓰는 무료 PDF 도구 모음. 파일은 기기 안에서만 처리됩니다.",
+  "start_url": "/zeropdf/",
+  "scope": "/zeropdf/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e11d48",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/zeropdf/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/zeropdf/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/zeropdf/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

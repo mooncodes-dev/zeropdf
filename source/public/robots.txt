@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mooncodes-dev.github.io/zeropdf/sitemap.xml

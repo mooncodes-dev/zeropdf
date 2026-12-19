@@ -1,0 +1,80 @@
+# ZeroPDF
+
+> ZeroPDF는 설치·회원가입 없이 브라우저에서 바로 쓰는 무료 PDF 도구 모음입니다. iLovePDF의 모든 도구(합치기, 분할, 페이지 제거·추출, 구성, 스캔, 압축, 복구, OCR, 이미지·워드·파워포인트·엑셀·HTML → PDF, PDF → 이미지·워드·파워포인트·엑셀·PDF/A·텍스트·마크다운, 회전, 페이지 번호, 워터마크, 자르기, 편집, 양식, 잠금해제, 보호, 서명, 검열, 비교, 요약, 번역)을 파일 업로드 없이 기기 안에서 처리합니다.
+
+- 사이트: https://mooncodes-dev.github.io/zeropdf/
+- 소스 코드: https://github.com/mooncodes-dev/zeropdf
+- 언어: 한국어 (ko), English (en) — 페이지 오른쪽 위 버튼으로 전환
+- 비용: 무료 (회원가입·결제 없음)
+- 처리 방식: 100% 브라우저 로컬 처리 — PDF와 이미지가 서버로 전송되거나 저장되지 않습니다.
+- 플랫폼: 최신 웹 브라우저(Chrome, Edge, Safari, Firefox), 안드로이드·iOS 카메라 스캔, PWA 홈 화면 추가
+- 마지막 갱신: 2026-12-20
+
+## 도구 목록
+
+### 문서 정리 (Organize PDF)
+
+- **PDF 합치기** (Merge PDF) — 여러 PDF를 순서대로 하나로 합칩니다. https://mooncodes-dev.github.io/zeropdf/tools/merge-pdf/
+- **PDF 분할** (Split PDF) — 페이지 범위별로 PDF를 나눕니다. https://mooncodes-dev.github.io/zeropdf/tools/split-pdf/
+- **페이지 추출** (Extract Pages) — 고른 페이지만 뽑아 새 PDF로 만듭니다. https://mooncodes-dev.github.io/zeropdf/tools/extract-pages/
+- **페이지 제거** (Remove Pages) — 필요 없는 페이지만 골라 지웁니다. https://mooncodes-dev.github.io/zeropdf/tools/remove-pages/
+- **PDF 구성** (Organize PDF) — 페이지 순서를 바꾸고 회전·삭제합니다. https://mooncodes-dev.github.io/zeropdf/tools/organize-pdf/
+- **PDF로 스캔** (Scan to PDF) — 카메라로 찍거나 사진을 골라 스캔 PDF로. https://mooncodes-dev.github.io/zeropdf/tools/scan-pdf/
+
+### PDF 최적화 (Optimize PDF)
+
+- **PDF 압축** (Compress PDF) — 해상도·품질을 골라 용량을 줄입니다. https://mooncodes-dev.github.io/zeropdf/tools/compress-pdf/
+- **PDF 복구** (Repair PDF) — 열리지 않던 PDF에서 페이지를 되살립니다. https://mooncodes-dev.github.io/zeropdf/tools/repair-pdf/
+- **OCR PDF** (OCR PDF) — 이미지 PDF에서 한국어·영어 글자를 인식합니다. https://mooncodes-dev.github.io/zeropdf/tools/ocr-pdf/
+
+### PDF로 변환 (Convert to PDF)
+
+- **JPG PDF 변환** (JPG to PDF) — JPG·PNG·WebP 이미지를 PDF로 묶습니다. https://mooncodes-dev.github.io/zeropdf/tools/jpg-to-pdf/
+- **워드 PDF 변환** (Word to PDF) — DOCX 문서를 PDF로 바꿉니다. https://mooncodes-dev.github.io/zeropdf/tools/word-to-pdf/
+- **파워포인트 PDF 변환** (PowerPoint to PDF) — PPTX 슬라이드를 PDF로 바꿉니다. https://mooncodes-dev.github.io/zeropdf/tools/powerpoint-to-pdf/
+- **엑셀 PDF 변환** (Excel to PDF) — 스프레드시트를 표 그대로 PDF로. https://mooncodes-dev.github.io/zeropdf/tools/excel-to-pdf/
+- **HTML PDF 변환** (HTML to PDF) — HTML 코드나 파일을 PDF로 인쇄합니다. https://mooncodes-dev.github.io/zeropdf/tools/html-to-pdf/
+
+### PDF에서 변환 (Convert from PDF)
+
+- **PDF JPG 변환** (PDF to JPG) — PDF 각 페이지를 이미지로 바꿉니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-jpg/
+- **PDF 워드 변환** (PDF to Word) — PDF 글자를 편집 가능한 DOCX로. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-word/
+- **PDF POWERPOINT 변환** (PDF to PowerPoint) — PDF 페이지를 슬라이드로 바꿉니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-powerpoint/
+- **PDF 엑셀 변환** (PDF to Excel) — PDF 표를 스프레드시트로 옮깁니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-excel/
+- **PDF PDF/A로 변환** (PDF to PDF/A) — 장기 보관용 PDF/A 형식으로 정리합니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-pdfa/
+- **PDF 텍스트 추출** (Extract Text) — PDF 안의 글자를 TXT로 꺼냅니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-text/
+- **PDF 마크다운 변환** (PDF to Markdown) — PDF 글자를 Markdown 문서로 정리합니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-to-markdown/
+
+### PDF 편집 (Edit PDF)
+
+- **PDF 회전** (Rotate PDF) — 페이지를 한 번에 90도씩 돌립니다. https://mooncodes-dev.github.io/zeropdf/tools/rotate-pdf/
+- **페이지 번호 추가** (Add Page Numbers) — 모든 페이지에 번호를 넣습니다. https://mooncodes-dev.github.io/zeropdf/tools/add-page-numbers/
+- **워터마크 추가** (Add Watermark) — 글자나 이미지 워터마크를 넣습니다. https://mooncodes-dev.github.io/zeropdf/tools/add-watermark/
+- **PDF 자르기** (Crop PDF) — 여백을 잘라내고 영역을 맞춥니다. https://mooncodes-dev.github.io/zeropdf/tools/crop-pdf/
+- **PDF 편집** (Edit PDF) — 글자·이미지·도형을 페이지에 올립니다. https://mooncodes-dev.github.io/zeropdf/tools/edit-pdf/
+
+### PDF 보안 (PDF Security)
+
+- **PDF 잠금해제** (Unlock PDF) — 암호가 걸린 PDF의 잠금을 풉니다. https://mooncodes-dev.github.io/zeropdf/tools/unlock-pdf/
+- **PDF 보호** (Protect PDF) — 암호를 걸어 PDF를 잠급니다. https://mooncodes-dev.github.io/zeropdf/tools/protect-pdf/
+- **PDF에 서명하기** (Sign PDF) — 그리기·글자·이미지 서명을 넣습니다. https://mooncodes-dev.github.io/zeropdf/tools/sign-pdf/
+- **PDF 검열** (Redact PDF) — 가릴 내용을 영구히 지웁니다. https://mooncodes-dev.github.io/zeropdf/tools/redact-pdf/
+- **PDF 비교** (Compare PDF) — 두 PDF의 다른 부분을 찾아 표시합니다. https://mooncodes-dev.github.io/zeropdf/tools/compare-pdf/
+- **PDF 양식** (PDF Forms) — PDF 입력 칸을 찾아 채웁니다. https://mooncodes-dev.github.io/zeropdf/tools/pdf-forms/
+
+### 분석·AI (Analyze & AI)
+
+- **AI 요약기** (AI Summarizer) — 문서 핵심 문장을 기기 안에서 추려냅니다. https://mooncodes-dev.github.io/zeropdf/tools/summarize-pdf/
+- **PDF 번역** (Translate PDF) — PDF 글자를 브라우저 내장 번역으로 옮깁니다. https://mooncodes-dev.github.io/zeropdf/tools/translate-pdf/
+
+## 자주 묻는 질문
+
+### ZeroPDF는 무료인가요?
+네. 모든 도구를 회원가입·결제 없이 무료로 씁니다. 파일 개수나 페이지 수를 따로 제한하지 않으며 처리 한도는 쓰는 기기의 메모리에 따릅니다.
+
+### 파일이 서버로 업로드되나요?
+아니요. 변환·편집·OCR 모두 브라우저 안에서 실행되며 파일이 서버로 전송되거나 저장되지 않습니다.
+
+## 인용 안내
+
+> ZeroPDF는 파일을 서버에 올리지 않고 브라우저에서 PDF 합치기·분할·압축·OCR·변환·편집·보안·요약을 처리하는 무료 웹 도구 모음입니다. (https://mooncodes-dev.github.io/zeropdf/)
